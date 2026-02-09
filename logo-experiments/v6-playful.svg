@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 200" width="700" height="200">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&amp;family=Noto+Sans+TC:wght@900&amp;display=swap');
+    </style>
+    <filter id="glow">
+      <feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#000" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <!-- Bouncy layout: each character slightly rotated for playful feel -->
+  <!-- 我 tilted left -->
+  <text x="55" y="140" font-family="'Noto Sans TC', sans-serif" font-size="115" font-weight="900" fill="#ff6b6b" stroke="#ff6b6b" stroke-width="10" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke fill" transform="rotate(-5, 55, 140)" filter="url(#glow)">我</text>
+
+  <!-- 愛 tilted right -->
+  <text x="170" y="135" font-family="'Noto Sans TC', sans-serif" font-size="115" font-weight="900" fill="#ff9ff3" stroke="#ff9ff3" stroke-width="10" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke fill" transform="rotate(3, 170, 135)" filter="url(#glow)">愛</text>
+
+  <!-- a tilted -->
+  <text x="310" y="138" font-family="'Fredoka', sans-serif" font-size="112" font-weight="700" fill="#feca57" stroke="#feca57" stroke-width="7" stroke-linejoin="round" paint-order="stroke fill" transform="rotate(-3, 310, 138)" filter="url(#glow)">a</text>
+
+  <!-- i with heart dot, tilted -->
+  <g transform="rotate(4, 395, 138)" filter="url(#glow)">
+    <!-- i stem -->
+    <rect x="389" y="72" width="18" height="70" rx="9" fill="#48dbfb"/>
+    <!-- heart dot -->
+    <g transform="translate(398, 52) scale(0.38)">
+      <path d="M0 30 C0 13 10 0 25 0 C35 0 40 10 40 15 C40 10 45 0 55 0 C70 0 80 13 80 30 C80 55 40 80 40 80 C40 80 0 55 0 30Z" fill="#ff6b6b"/>
+    </g>
+  </g>
+
+  <!-- .tw -->
+  <circle cx="438" cy="138" r="7" fill="#c8d6e5" transform="rotate(2, 438, 138)"/>
+  <text x="455" y="138" font-family="'Fredoka', sans-serif" font-size="112" font-weight="600" fill="#a29bfe" stroke="#a29bfe" stroke-width="6" stroke-linejoin="round" paint-order="stroke fill" transform="rotate(2, 455, 138)" filter="url(#glow)">t</text>
+  <text x="515" y="142" font-family="'Fredoka', sans-serif" font-size="112" font-weight="600" fill="#a29bfe" stroke="#a29bfe" stroke-width="6" stroke-linejoin="round" paint-order="stroke fill" transform="rotate(-4, 515, 142)" filter="url(#glow)">w</text>
+</svg>

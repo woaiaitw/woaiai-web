@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 180" width="680" height="180">
+  <defs>
+    <linearGradient id="heartPink" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ff9ff3" />
+      <stop offset="100%" style="stop-color:#f368e0" />
+    </linearGradient>
+    <linearGradient id="skyBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#48dbfb" />
+      <stop offset="100%" style="stop-color:#0abde3" />
+    </linearGradient>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&amp;family=Noto+Sans+TC:wght@900&amp;display=swap');
+    </style>
+  </defs>
+  <!-- 我 with bubbly rounded stroke -->
+  <text x="20" y="128" font-family="'Noto Sans TC', sans-serif" font-size="110" font-weight="900" fill="#ff9ff3" stroke="#ff9ff3" stroke-width="10" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke fill">我</text>
+
+  <!-- Heart replacing 愛 -->
+  <g transform="translate(128, 22)">
+    <path d="M52 110 C52 110 6 72 6 38 C6 16 22 2 42 2 C50 2 52 12 52 18 C52 12 54 2 62 2 C82 2 98 16 98 38 C98 72 52 110 52 110Z" fill="url(#heartPink)" stroke="#ff9ff3" stroke-width="4" stroke-linejoin="round"/>
+  </g>
+
+  <!-- ai.tw in Fredoka -->
+  <text x="248" y="125" font-family="'Fredoka', sans-serif" font-size="108" font-weight="700" fill="url(#skyBlue)" letter-spacing="-2">ai</text>
+  <text x="378" y="125" font-family="'Fredoka', sans-serif" font-size="108" font-weight="500" fill="#c8d6e5" letter-spacing="-2">.tw</text>
+</svg>

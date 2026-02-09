@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>我愛ai.tw Logo Experiments</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700;800;900&family=Noto+Sans+TC:wght@700;900&family=Space+Grotesk:wght@400;700&family=Montserrat:wght@400;800&family=Nunito:wght@400;900&display=swap');
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Inter', sans-serif;
+    background: #f8f9fa;
+    padding: 40px;
+  }
+  h1 {
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 8px;
+  }
+  .subtitle {
+    color: #888;
+    font-size: 14px;
+    margin-bottom: 40px;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+    max-width: 1400px;
+  }
+  .card {
+    background: white;
+    border-radius: 16px;
+    padding: 32px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+  }
+  .card h3 {
+    font-size: 14px;
+    color: #666;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    align-self: flex-start;
+  }
+  .card .desc {
+    font-size: 12px;
+    color: #999;
+    align-self: flex-start;
+  }
+  .logo-wrap {
+    padding: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 120px;
+  }
+  .logo-wrap img {
+    max-width: 100%;
+    height: auto;
+  }
+  .dark-bg {
+    background: transparent;
+  }
+</style>
+</head>
+<body>
+  <h1>我愛ai.tw — Wordmark Experiments</h1>
+  <p class="subtitle">6 variations exploring the bilingual wordplay (愛 = ai = love)</p>
+
+  <div class="grid">
+    <div class="card">
+      <h3>V1 — Clean Modern</h3>
+      <p class="desc">Chinese in navy, "ai" in red, ".tw" in muted blue. Simple color hierarchy.</p>
+      <div class="logo-wrap">
+        <img src="v1-clean.svg" alt="v1">
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>V2 — Heart Icon</h3>
+      <p class="desc">Replaces 愛 with a heart icon, making the love connection visual.</p>
+      <div class="logo-wrap">
+        <img src="v2-heart.svg" alt="v2">
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>V3 — Stacked</h3>
+      <p class="desc">Two-line layout. Chinese on top, "ai.tw" below with purple gradient.</p>
+      <div class="logo-wrap">
+        <img src="v3-bold-stacked.svg" alt="v3">
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>V4 — Unified Line</h3>
+      <p class="desc">Red gradient for Chinese, blue gradient for English. Subtle underline accent.</p>
+      <div class="logo-wrap">
+        <img src="v4-unified.svg" alt="v4">
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>V5 — Dark Badge</h3>
+      <p class="desc">Dark rounded rectangle with white Chinese text and gold "ai" glow.</p>
+      <div class="logo-wrap dark-bg">
+        <img src="v5-rounded-badge.svg" alt="v5">
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>V6 — Playful</h3>
+      <p class="desc">Rounded typeface with a heart replacing the dot on the "i".</p>
+      <div class="logo-wrap">
+        <img src="v6-playful.svg" alt="v6">
+      </div>
+    </div>
+  </div>
+</body>
+</html>
